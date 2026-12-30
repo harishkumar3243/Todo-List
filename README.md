@@ -23,3 +23,7 @@ npm run preview
 ```
 
 The production app registers a service worker to cache the application shell and static assets for offline use. Use the same browser and device to access local task data. Use Settings to export a JSON backup before changing devices or clearing browser data.
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
